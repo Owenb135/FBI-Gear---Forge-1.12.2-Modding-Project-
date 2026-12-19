@@ -1,5 +1,6 @@
-
 # FBI Gear
+
+[![Download on Modrinth](https://img.shields.io/badge/Modrinth-Download-1bd96a?logo=modrinth&logoColor=white)](https://modrinth.com/mod/fbi-gear)
 
 FBI gear, my very first mod, is a police themed mod including many diffrent items and features. The mod pairs well with the MrCrayfish Gun Mod.
 
@@ -46,5 +47,3 @@ FBI gear, my very first mod, is a police themed mod including many diffrent item
 Contributions are always welcome!
 
 Go to Github to find out some ways to help.
-
-
